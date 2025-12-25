@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# OS
+.DS_Store
+
+# Project outputs
+output/
+result_*.csv
+
+# Local data
+stock_data.csv
+
+# Editor
+.vscode/
+.idea/
